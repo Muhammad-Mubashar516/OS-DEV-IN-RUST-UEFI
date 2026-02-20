@@ -1,0 +1,10 @@
+[package]
+name = "mubashar_uefi"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Humne 'logger' feature on kar di hai taake extra crate ki zaroorat na rahe
+uefi = { version = "0.30.0", features = ["logger"] }
+log = "0.4"
+linked_list_allocator = "0.10.5" # Ye memory manage karega
